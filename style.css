@@ -1,0 +1,239 @@
+body
+{
+    /* background-image: url(web.jpg); */
+    background:rgb(207, 241, 255);
+    
+}
+.head
+{
+    background-color:white;
+    padding: 10px;
+    border-radius: 15px;
+    font-weight: bold;
+    font-size: 30px;
+    color: white;
+    display: flex;
+    position: relative;
+    top: 20px;
+}
+.head a{
+    margin-left:30px;
+ margin:15px;
+ font-size: 20px;
+font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+color: black;
+text-decoration: none;
+}
+a:active{
+    text-decoration: underline;
+}
+a:hover{
+    color:rgb(255, 0, 0);
+    text-decoration: underline;
+
+}
+a{
+    text-decoration: none;
+    color: black;
+
+}
+.div
+{
+    margin-top: 30px;
+    margin-left: 50px;
+    margin-right: 50px;
+    background-color:rgb(230, 232, 235);
+    height:auto;
+    width: auto;
+    border-radius:15px;
+}
+h1
+{
+   color:rgb(13, 13, 153);
+   font-size: 45px;
+}
+.center
+{
+    text-align: center;
+}
+.align
+{
+    padding: 60px;
+    margin: 45px;
+    margin-top: -500px;
+}
+.pera
+{
+    font-size: 11px;
+    color: rgb(192, 43, 135);
+}
+.p
+{
+    color: rgb(85, 77, 77);
+    font-size: 19px;
+    margin-top:5px;
+    margin-right: 500px;
+}  
+.button
+{
+   padding: 10px;
+    border-radius: 5px;
+    background: rgb(255, 69, 0);
+    color: white;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    position: absolute;
+    left:1000px;
+}
+.button:hover
+{
+
+    background:rgba(183, 217, 234, 0.911);
+    transform: scale(0.9);
+   }
+.button1
+{
+    padding: 10px;
+    border-radius: 5px;
+    background: rgb(255, 69, 0);
+    color: white;
+    text-decoration: none;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.button1:hover
+{
+    background:rgba(183, 217, 234, 0.911);
+        transform: scale(0.9);
+
+}
+.button2
+{
+padding: 10px;
+margin: 20px;
+ margin-left:-750px;
+    border-radius: 5px;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.button2:hover
+{
+    background:rgba(183, 217, 234, 0.911);
+    transform: scale(0.9);
+}
+.name
+{
+    font-family:Arial, Helvetica, sans-serif;
+}
+.img{
+    margin-left:700px;
+    margin-top:-120px;
+}
+/*About css file*/
+#Photo
+{
+   position: relative;
+   border-radius:100%;
+   border: 15px solid white;
+   top: 20px; 
+   left: 40px; 
+   width: 100px;
+}
+#pht{
+    margin-left:-25px;
+    margin-top:-40px;
+}
+#aboutme
+{  
+    position: absolute;
+    left:150px;
+    top: 30px;
+    font-size: 40px;
+    white-space: nowrap;
+}
+#ph
+{
+    position: absolute;
+    color: rgb(123, 123, 123);
+    left:170px;
+    top: 120px;
+    white-space: nowrap;
+}
+#font
+{
+    font-size: 30px;
+    margin-left: 100px;
+    margin-top: 80px;
+}
+#div1
+{
+    height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-left: 150px;
+}
+#box
+{   
+    margin-top: -300px;
+    background-color: rgb(255, 255, 255);
+    height: 200px;
+    width: 200px;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 23px;
+    text-align: center;
+    position: relative;
+}
+#box:hover{
+    transform: scale(0.9);
+}
+#button
+{
+    position: absolute;
+    padding: 10px;
+    border-radius: 5px;
+    background: rgb(255, 69, 0);
+    color: white;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    left: 110px;
+
+}
+#button:hover
+{
+    background:black;
+        transform: scale(0.9);
+
+}
+#ul
+{
+    text-align: left;
+    font-weight: none;
+    font-size: 15px;
+}
+#head
+{
+    background-color:white;
+    padding: 10px;
+    border-radius: 15px;
+    width: cover;
+    font-weight: bold;
+    font-size: 30px;
+    color: white;
+    display: flex;
+    position: sticky;
+    top: 20px;
+    justify-self: center;
+    width:1500px;
+}
+#head a{
+    margin-left:30px;
+ margin:15px;
+ font-size: 20px;
+font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+color: black;
+text-decoration: none;
+}
+#head a:active{
+    text-decoration: underline;
+}
+#head a:hover{
+    color:blue;
+}
